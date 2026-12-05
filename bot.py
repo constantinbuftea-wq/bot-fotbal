@@ -342,17 +342,17 @@ def build_match_card_image(mid: int, lang: str = "ro") -> bytes:
     img = Image.new("RGB", (w, h_px), (14, 21, 32))
     draw = ImageDraw.Draw(img)
 
-    f_comp = load_font(23, bold=True)
-    f_date = load_font(18, bold=False)
-    f_role = load_font(15, bold=True)
-    f_team = load_font(30, bold=True)
-    f_vs = load_font(20, bold=False)
-    f_disc = load_font(17, bold=False)
-    f_sc_val = load_font(30, bold=True)
-    f_sc_pct = load_font(21, bold=True)
-    f_sec = load_font(20, bold=True)
-    f_row_lbl = load_font(21, bold=False)
-    f_row_val = load_font(21, bold=True)
+    f_comp = load_font(30, bold=True)
+    f_date = load_font(24, bold=False)
+    f_role = load_font(22, bold=True)
+    f_team = load_font(38, bold=True)
+    f_vs = load_font(26, bold=False)
+    f_disc = load_font(24, bold=False)
+    f_sc_val = load_font(38, bold=True)
+    f_sc_pct = load_font(28, bold=True)
+    f_sec = load_font(28, bold=True)
+    f_row_lbl = load_font(28, bold=False)
+    f_row_val = load_font(28, bold=True)
 
     draw_rounded_box(
         draw, (28, 28, w - 28, h_px - 28), radius=26, fill=(22, 33, 49), outline=(44, 64, 92), width=2
