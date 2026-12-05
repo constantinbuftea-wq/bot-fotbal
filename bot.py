@@ -338,7 +338,7 @@ def build_match_card_image(mid: int, lang: str = "ro") -> bytes:
     as_ = get_team_recent_stats(a.get("id"), 10)
     top3 = estimate_top_scores(hs, as_)
 
-    w, h_px = 900, 980
+    w, h_px = 900,1150
     img = Image.new("RGB", (w, h_px), (14, 21, 32))
     draw = ImageDraw.Draw(img)
 
