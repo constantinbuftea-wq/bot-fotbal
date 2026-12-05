@@ -348,7 +348,7 @@ def build_match_card_image(mid: int, lang: str = "ro") -> bytes:
     f_team = load_font(38, bold=True)
     f_vs = load_font(26, bold=False)
     f_disc = load_font(24, bold=False)
-    f_sc_val = load_font(38, bold=True)
+    f_sc_val = load_font(44, bold=True)
     f_sc_pct = load_font(36, bold=True)
     f_sec = load_font(36, bold=True)
     f_row_lbl = load_font(36, bold=False)
